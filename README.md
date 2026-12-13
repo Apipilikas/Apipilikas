@@ -2,8 +2,9 @@
 - 👀 I’m interested in Computer Science. Fields of interest:
   - Machine Learning
   - Software engineering
-- 🎓 I have earned my Bachelor degree at Athens University of Economics and Business (AUEB).
-- 🏫 I’m currently studying Software Engineering at University of Amsterdam.
+- 🎓 I have earned my Bachelor degree at Athens University of Economics and Business (AUEB) in Computer Science.
+- 🎓 I have earned my Master degree at University of Amsterdam in Software Engineering.
+- 🏫 I’m currently fulfilling mandatory military commitment.
 - 📌 LinkedIn: www.linkedin.com/in/aggelos-pipilikas
 - 📫 apipilikas@gmail.com
 
